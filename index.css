@@ -1,0 +1,58 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:rgb(19, 55, 33);
+    font-size: 1.5rem;
+    text-align:center;
+}
+img {
+    width: 15rem;
+}
+#pokemonName {
+    font-size: 2rem;
+    padding: 1rem;
+    border: 2px solid hsl(120, 36%, 16%);
+    color:rgb(4, 31, 13);
+}
+
+.button {
+    color:hsl(113, 46%, 70%);
+    padding: 1rem;
+    background-color:hsl(120, 36%, 16%);
+    border-radius: 5px;
+    font-size: 2rem;
+}
+
+.button:hover {
+    background-color:hsl(134, 45%, 65%);
+    color:hsl(120, 36%, 16%);
+    cursor: pointer;
+}
+
+#pokePic {
+    background-color:hsl(142, 20%, 74%);
+}
+
+
+#moreInfo {
+    background-color:hsl(142, 20%, 74%);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+
+#pokemonType {
+    padding: 0px 2rem 0px 2rem;
+    height:fit-content;
+}
+#pokemonEvolutions {
+    padding: 0px 2rem 0px 2rem;
+    height:fit-content;
+}
+#pokemonNextPicture {
+    padding: 0px 2rem 0px 2rem;
+    width: 10rem;
+
+}
+
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <input type="text"
+            id="pokemonName"
+            placeholder="Give Pokemon..."
+    />
+    <button onclick="fetchData()" class="button">Fetch Pokemon</button><br>
+    <div id="pokemonInfo" style="display: none">
+        <h3>Picture of your Pokemon</h3>
+        <div id="pokePic">
+            
+        <img src="" alt="Pokemon Picture" id="pokemonPicture"></img>
+        </div>
+        <h3>More Information</h3>
+        <div id="moreInfo">
+            
+            <p id="pokemonType"></p>
+            <p id="pokemonEvolutions"></p>
+            <img src="" alt="Pokemon Picture" id="pokemonNextPicture"></img>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
